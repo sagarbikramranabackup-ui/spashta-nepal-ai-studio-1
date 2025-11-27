@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ne">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <meta name="theme-color" content="#FDFBF7" />
+    <meta name="description" content="Spashta Nepal: The most transparent donation platform. Every rupee tracked." />
+    <title>Spashta Nepal | स्पष्ट नेपाल</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="https://aistudiocdn.com/icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Khand:wght@300;400;500;600;700&family=Mukta:wght@200;300;400;500;600;700;800&family=Yatra+One&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nepal: {
+                red: '#DC143C', // Simrik color
+                blue: '#003893',
+                gold: '#FFD700',
+                goldDark: '#C5A000',
+                cream: '#FDFBF7',
+                dark: '#1A1A1A'
+              }
+            },
+            fontFamily: {
+              sans: ['Mukta', 'sans-serif'],
+              display: ['Khand', 'sans-serif'],
+              sacred: ['Yatra One', 'serif'],
+            },
+            animation: {
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 3s ease-in-out infinite',
+              'spin-slow': 'spin 20s linear infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Dhaka Topi Cursor (SVG Data URI) */
+      body {
+        font-family: 'Mukta', sans-serif;
+        background-color: #FDFBF7;
+        overflow-x: hidden;
+        cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="%23DC143C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 12h16L12 2z"/><path d="M4 12l2 8h12l2-8"/><path d="M4 12h16"/></svg>') 16 16, auto;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #DC143C;
+        border-radius: 4px;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .sacred-gradient {
+        background: radial-gradient(circle at center, #2e1010 0%, #000000 100%);
+      }
+      .golden-text {
+        background: linear-gradient(to bottom, #FFD700, #FDB931);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@18.3.1/",
+    "react": "https://aistudiocdn.com/react@18.3.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@18.3.1/",
+    "react-dom": "https://aistudiocdn.com/react-dom@18.3.1",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@6.28.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@0.454.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@11.11.11",
+    "recharts": "https://aistudiocdn.com/recharts@2.13.0",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@2.45.4"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js').then(function(registration) {
+            console.log('ServiceWorker registration successful');
+          }, function(err) {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

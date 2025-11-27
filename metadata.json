@@ -1,0 +1,7 @@
+{
+  "name": "Spashta Nepal (स्पष्ट नेपाल)",
+  "description": "Nepal's ultra-premium transparent donation platform. Every rupee tracked, every soul connected.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
